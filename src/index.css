@@ -1,0 +1,13 @@
+* { box-sizing: border-box; margin: 0; padding: 0; font-family: sans-serif; }
+body { background: #1a1a2e; color: white; display: flex; justify-content: center; align-items: center; min-height: 100vh; }
+.app-container { width: 100%; padding: 20px; display: flex; justify-content: center; }
+.genie-card { background: #0f3460; border: 2px solid #e94560; border-radius: 20px; padding: 40px; max-width: 500px; width: 100%; text-align: center; }
+h1 { color: #e94560; font-size: 2.5rem; margin-bottom: 15px; }
+.speech-bubble { background: white; color: #1a1a2e; padding: 20px; border-radius: 15px; font-weight: bold; margin-bottom: 30px; border: 3px solid #e94560; }
+.button-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 15px; }
+.button-grid button:nth-child(3) { grid-column: span 2; }
+button { background-color: #1a1a2e; color: white; border: 1px solid #e94560; padding: 15px; border-radius: 10px; font-size: 1rem; cursor: pointer; }
+button:hover:not(:disabled) { background-color: #e94560; }
+.magic-btn { background-color: #e94560; padding: 15px 30px; margin-top: 20px; border: none; font-weight: bold; font-size: 1.2rem; }
+.image-container { margin: 20px 0; border-radius: 15px; overflow: hidden; border: 3px solid #e94560; background: #1a1a2e; }
+.prediction-image { width: 100%; display: block; }
